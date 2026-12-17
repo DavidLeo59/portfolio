@@ -1,4 +1,46 @@
+# ============================================================
+# robots.txt — Daud Asad (David Leo) Portfolio
+# Live URL: https://davidleo59.github.io/portfolio/
+# ============================================================
+
+# Allow all search engines and AI crawlers full access
 User-agent: *
 Allow: /
+Disallow:
 
+# Explicitly allow major Search & AI Search crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+# Sitemap location
 Sitemap: https://davidleo59.github.io/portfolio/sitemap.xml
