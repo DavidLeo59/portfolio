@@ -1,24 +1,30 @@
 # ============================================================
-# robots.txt — Daud Asad (David Leo) Portfolio
-# Live URL: https://davidleo59.github.io/portfolio/
+# robots.txt — Daud Asad (David Leo) | David Leo / Daud Asad
+# Official Portfolio: https://davidleo59.github.io/portfolio/
+# Purpose: Allow all Search Engines
 # ============================================================
 
-# Allow all search engines and AI crawlers full access
+# Default: Allow all crawlers full access
 User-agent: *
 Allow: /
 Disallow:
 
-# Explicitly allow major Search & AI Search crawlers
 User-agent: Googlebot
 Allow: /
 
 User-agent: Googlebot-Image
 Allow: /
 
-User-agent: Bingbot
+User-agent: Googlebot-News
 Allow: /
 
-User-agent: DuckDuckBot
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Gemini-Deep-Research
+Allow: /
+
+User-agent: Google-CloudVertexBot
 Allow: /
 
 User-agent: GPTBot
@@ -30,10 +36,73 @@ Allow: /
 User-agent: ChatGPT-User
 Allow: /
 
-User-agent: PerplexityBot
+User-agent: Meta-WebIndexer
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: meta-externalfetcher
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: BingPreview
+Allow: /
+
+User-agent: msnbot
+Allow: /
+
+User-agent: adidxbot
 Allow: /
 
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: CCBot
 Allow: /
 
 User-agent: LinkedInBot
@@ -42,5 +111,19 @@ Allow: /
 User-agent: Twitterbot
 Allow: /
 
-# Sitemap location
+User-agent: Discordbot
+Allow: /
+
+User-agent: TelegramBot
+Allow: /
+
+User-agent: Slackbot-LinkExpanding
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+# ------------------------------------------------------------
+# SITEMAP
+# ------------------------------------------------------------
 Sitemap: https://davidleo59.github.io/portfolio/sitemap.xml
